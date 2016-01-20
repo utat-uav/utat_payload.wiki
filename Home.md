@@ -1,1 +1,5 @@
-To build, run `cmake` followed by `make` in the root directory (\utat_payload).
+To build the executables, create a build directory (ie.\utat_payload\build).
+Run `cmake` followed by `make` in the build directory.
+
+The `.\init_teledyne` script needs to be run first. It calls aravis tools.
+Next, navigate to \utat_payload\main\ and run `.\utxPayload`.
