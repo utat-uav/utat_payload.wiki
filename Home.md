@@ -1,0 +1,1 @@
+To build, run 'cmake' followed by 'make'.
