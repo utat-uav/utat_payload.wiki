@@ -1,1 +1,1 @@
-To build, run `cmake` followed by `make`.
+To build, run `cmake` followed by `make` in the root directory (\utat_payload).
