@@ -5,3 +5,7 @@ The `.\init_teledyne` script needs to be run first. It calls aravis tools.
 Next, move `.\utxPayload` to the user directory (the one with `\Documents` and `\Pictures`) and run `.\utxPayload`.
 
 To shutdown the odroid, run `shutdown now -h`.
+
+---
+
+You can find documentation on aravis [here](http://controls.diamond.ac.uk/downloads/support/aravisGigE/0-1-8/documentation/aravis-0.2/index.html).
