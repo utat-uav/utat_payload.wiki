@@ -9,4 +9,4 @@ To shutdown the odroid, run `shutdown now -h`.
 ---
 
 You can find documentation on aravis [here](http://controls.diamond.ac.uk/downloads/support/aravisGigE/0-1-8/documentation/aravis-0.2/index.html).
-Possibly use AravisGigE library [here](http://controls.diamond.ac.uk/downloads/support/aravisGigE/0-1-9/documentation/doxygen/index.html).
+Possibly use AravisGigE library [here](http://controls.diamond.ac.uk/downloads/support/aravisGigE/0-3-5dls5/documentation/doxygen/index.html).
