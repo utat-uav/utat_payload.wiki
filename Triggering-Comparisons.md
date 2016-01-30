@@ -1,0 +1,1 @@
+Continous triggering @ 50000 exposure = 1004 ms per trigger.
